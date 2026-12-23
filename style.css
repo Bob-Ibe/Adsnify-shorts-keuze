@@ -1,0 +1,154 @@
+:root{--ink:#040918;--navy:#0B1220;--vlak:#111a2c;--lijn:rgba(255,255,255,.09);--lime:#99CC33;--teal:#48A998;--rood:#ff6b5e;--wit:#f3f6fb;--grijs:#9aa6ba}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--ink);color:var(--wit);font:400 17px/1.55 "Albert Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;color:var(--lime);letter-spacing:0}
+.mono{font:400 12px/1.4 "Fragment Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+main{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:72px 0;border-top:1px solid var(--lijn)}
+section.hero{border-top:0;padding-top:140px}
+h1{font-weight:900;font-size:clamp(40px,7vw,84px);line-height:1;letter-spacing:-.03em;margin:18px 0 22px;max-width:900px}
+h1 em,h2 em{font-size:1.08em}
+h2{font-weight:800;font-size:clamp(30px,4.4vw,52px);line-height:1.05;letter-spacing:-.025em;margin:14px 0 14px}
+.intro{font-size:20px;color:#cfd7e4;max-width:720px}
+.sub{color:var(--grijs);max-width:720px;margin-bottom:34px}
+.klein-tekst{font-size:14px;color:var(--grijs);margin-top:16px}
+
+.bar{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(4,9,24,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--lijn)}
+.bar-in{max-width:1180px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:20px}
+.merk{font-weight:800;font-size:16px;display:flex;align-items:center;gap:9px;white-space:nowrap}
+.merk em{font-size:20px}
+.stip{width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 14px var(--lime)}
+.voortgang{flex:1;display:flex;align-items:center;gap:12px;justify-content:flex-end;font:400 12px "Fragment Mono",monospace;color:var(--grijs);white-space:nowrap}
+.balk{width:min(220px,30vw);height:6px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}
+.balk i{display:block;height:100%;width:0;background:var(--lime);border-radius:9px;transition:width .3s}
+
+.knop{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--lime);color:#0a1404;font:800 15px "Albert Sans",sans-serif;padding:13px 20px;border-radius:999px;border:1px solid var(--lime);text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.knop:hover{transform:translateY(-1px);background:#aee04a}
+.knop.klein{padding:9px 15px;font-size:13px}
+.knop.lijn{background:transparent;color:var(--wit);border-color:rgba(255,255,255,.25)}
+.knop.lijn:hover{background:rgba(255,255,255,.07)}
+
+.stappen{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px}
+.stappen li{background:var(--navy);border:1px solid var(--lijn);border-radius:18px;padding:20px;display:flex;gap:14px;align-items:flex-start;font-size:16px;color:#d5dce8}
+.stappen b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--lime);color:#0a1404;display:grid;place-items:center;font-weight:900}
+
+/* stijlen */
+.stijlen{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stijl{background:var(--navy);border:1px solid var(--lijn);border-radius:22px;padding:14px;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s}
+.stijl.gekozen{border-color:var(--lime);box-shadow:0 0 0 1px var(--lime),0 18px 50px rgba(153,204,51,.12)}
+.stijl-kop{display:flex;align-items:center;gap:12px;margin:14px 4px 6px}
+.letter{width:44px;height:44px;border-radius:13px;background:var(--lime);color:#0a1404;font:900 24px "Albert Sans";display:grid;place-items:center;flex:none}
+.stijl h3{font-size:20px;font-weight:800;line-height:1.15}
+.stijl p{font-size:15px;color:var(--grijs);margin:4px 4px 10px}
+.stijl ul{list-style:none;margin:0 4px 16px;font-size:14.5px;color:#d5dce8;flex:1}
+.stijl li{padding:7px 0 7px 20px;border-top:1px solid var(--lijn);position:relative}
+.stijl li:before{content:"";position:absolute;left:2px;top:15px;width:7px;height:7px;border-radius:50%;background:var(--teal)}
+.stijl .knop{width:100%}
+.stijl.gekozen .knop{background:#0a1404;color:var(--lime)}
+.frame{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#000}
+.frame video{width:100%;height:100%;object-fit:cover;display:block}
+
+.keuzeregel{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:28px;padding:18px 22px;background:var(--navy);border:1px solid var(--lijn);border-radius:18px;font-weight:700}
+.letters{display:flex;gap:8px;flex-wrap:wrap}
+.letters button{min-width:44px;height:40px;padding:0 13px;border-radius:11px;border:1px solid rgba(255,255,255,.2);background:transparent;color:var(--wit);font:800 15px "Albert Sans";cursor:pointer;transition:.15s}
+.letters button:hover{border-color:var(--lime)}
+.letters button.aan{background:var(--lime);border-color:var(--lime);color:#0a1404}
+.letters.groot button{height:48px;min-width:54px;font-size:17px}
+
+/* filter */
+.filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.filter button{padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:transparent;color:var(--wit);font:700 14px "Albert Sans";cursor:pointer}
+.filter button.aan{background:var(--wit);color:var(--ink);border-color:var(--wit)}
+
+/* video kaarten */
+.videos{display:grid;gap:22px}
+.vk{display:grid;grid-template-columns:300px 1fr;gap:28px;background:var(--navy);border:1px solid var(--lijn);border-radius:24px;padding:18px}
+.vk.klaar{border-color:rgba(153,204,51,.45)}
+.vk-info{padding:6px 6px 6px 0;min-width:0}
+.vk-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tag{font:400 11.5px "Fragment Mono",monospace;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:8px;border:1px solid var(--lijn);color:var(--grijs)}
+.tag.stijltag{background:var(--lime);border-color:var(--lime);color:#0a1404;font-weight:700}
+.tag.ok{color:var(--lime);border-color:rgba(153,204,51,.5);display:none}
+.vk.klaar .tag.ok{display:inline-block}
+.vk h3{font-size:clamp(22px,2.6vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.12;margin:12px 0 4px}
+.vk .wat{color:var(--grijs);font-size:15px;margin-bottom:16px}
+.kopje{font:400 11.5px "Fragment Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--grijs);margin:18px 0 9px}
+.els{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.el{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--vlak);border:1px solid var(--lijn);border-radius:13px;padding:8px 8px 8px 14px;font-size:15px;font-weight:600;transition:.15s}
+.el.ja{border-color:var(--lime);background:rgba(153,204,51,.1)}
+.el.nee{border-color:var(--rood);background:rgba(255,107,94,.09);color:#c9cfda}
+.el.nee>span{text-decoration:line-through;text-decoration-color:rgba(255,107,94,.7)}
+.jn{display:flex;gap:5px;flex:none}
+.jn button{width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:transparent;color:var(--grijs);cursor:pointer;display:grid;place-items:center;transition:.15s}
+.jn svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.jn button:hover{color:var(--wit);border-color:rgba(255,255,255,.4)}
+.el.ja .jn .j{background:var(--lime);border-color:var(--lime);color:#0a1404}
+.el.nee .jn .n{background:var(--rood);border-color:var(--rood);color:#1c0503}
+.rij{display:flex;gap:26px;flex-wrap:wrap}
+.oordeel{display:flex;gap:8px;flex-wrap:wrap}
+.oordeel button{padding:10px 15px;border-radius:11px;border:1px solid rgba(255,255,255,.2);background:transparent;color:var(--wit);font:700 14.5px "Albert Sans";cursor:pointer;transition:.15s}
+.oordeel button.aan{background:var(--lime);border-color:var(--lime);color:#0a1404}
+.oordeel button.aan[data-w="Niet gebruiken"]{background:var(--rood);border-color:var(--rood)}
+.tekst2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:4px}
+.veld{display:block}
+.veld>span{display:block;font:400 11.5px "Fragment Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--grijs);margin:18px 0 8px}
+textarea,input[type=text]{width:100%;background:var(--vlak);border:1px solid var(--lijn);border-radius:13px;color:var(--wit);font:500 16px/1.45 "Albert Sans",sans-serif;padding:12px 14px;resize:vertical}
+textarea:focus,input:focus{outline:none;border-color:var(--lime)}
+::placeholder{color:#66728a}
+button:focus-visible,a:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+
+/* mix */
+.mix{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mixrij{background:var(--navy);border:1px solid var(--lijn);border-radius:18px;padding:18px 20px}
+.mixrij h3{font-size:18px;font-weight:800}
+.mixrij p{font-size:14.5px;color:var(--grijs);margin:2px 0 12px}
+
+/* thumbs */
+.thumbs{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.thumb{position:relative;border:2px solid transparent;border-radius:16px;overflow:hidden;cursor:pointer;background:var(--navy);padding:0;display:block;transition:.15s}
+.thumb img{width:100%;display:block;aspect-ratio:9/16;object-fit:cover}
+.thumb span{position:absolute;left:8px;top:8px;width:30px;height:30px;border-radius:9px;background:rgba(4,9,24,.8);color:var(--wit);font:800 15px "Albert Sans";display:grid;place-items:center}
+.thumb.aan{border-color:var(--lime)}
+.thumb.aan span{background:var(--lime);color:#0a1404}
+
+/* eind */
+.eind{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.knoppen{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.overzicht{background:var(--navy);border:1px solid var(--lijn);border-radius:18px;padding:20px;font:400 13px/1.6 "Fragment Mono",monospace;color:#d5dce8;white-space:pre-wrap;word-break:break-word;max-height:620px;overflow:auto}
+.wis{margin-top:22px;background:none;border:0;color:var(--grijs);font:500 14px "Albert Sans";text-decoration:underline;cursor:pointer}
+footer{max-width:1180px;margin:0 auto;padding:34px 24px 60px;border-top:1px solid var(--lijn)}
+footer .mono{color:var(--grijs)}
+
+@media (max-width:1020px){
+  .stijlen{grid-template-columns:1fr 1fr}
+  .thumbs{grid-template-columns:repeat(3,1fr)}
+  .vk{grid-template-columns:240px 1fr;gap:20px}
+  .els{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  body{font-size:16px}
+  main{padding:0 16px}
+  section{padding:52px 0}
+  section.hero{padding-top:108px}
+  .bar-in{padding:10px 16px;gap:12px}
+  .merk{font-size:14px}.merk em{font-size:17px}
+  .voortgang .balk{display:none}
+  .voortgang{font-size:11px}
+  .knop.klein{padding:8px 12px;font-size:12px}
+  .intro{font-size:18px}
+  .stappen{grid-template-columns:1fr}
+  .stijlen{grid-template-columns:1fr;gap:20px}
+  .stijl .frame{max-width:300px;margin:0 auto;width:100%}
+  .vk{grid-template-columns:1fr;padding:14px;border-radius:20px}
+  .vk .frame{max-width:300px;margin:0 auto;width:100%}
+  .vk-info{padding:0}
+  .tekst2,.mix,.eind{grid-template-columns:1fr}
+  .thumbs{grid-template-columns:1fr 1fr}
+  .knoppen .knop{flex:1 1 100%}
+  .rij{gap:6px}
+}
+@media (max-width:400px){
+  .voortgang span{display:none}
+  .bar-in{justify-content:space-between}
+}
