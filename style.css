@@ -185,3 +185,8 @@ button,a,.thumb{-webkit-tap-highlight-color:transparent;touch-action:manipulatio
 @media (max-width:360px){
   .merk-lang{display:none}
 }
+.thumb{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:0 10px 9px;gap:0 6px;color:var(--wit)}
+.thumb img{flex:0 0 calc(100% + 20px);width:calc(100% + 20px);margin:0 -10px 9px}
+.thumb span,.thumb i{position:static}
+.thumb span{background:rgba(255,255,255,.1)}
+.thumb i{background:none;padding:0}
