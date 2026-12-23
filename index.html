@@ -2,88 +2,87 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#040918">
-<title>Adsnify podcast shorts: ronde 3</title>
+<title>Adsnify podcast shorts: kies jullie stijl</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800;900&family=Fragment+Mono&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=1">
 </head>
 <body>
 
 <header class="bar">
   <div class="bar-in">
-    <div class="merk"><span class="stip"></span>Adsnify <span class="merk-lang">podcast</span> <em>shorts</em></div>
-    <div class="voortgang"><div class="balk"><i id="balk"></i></div><span id="teller">0 van 12 beoordeeld</span><span id="tellerkort">0/12</span></div>
-    <a class="knop klein" href="#versturen">Versturen</a>
+    <div class="merk"><span class="stip"></span>Adsnify podcast <em>shorts</em></div>
+    <div class="voortgang"><div class="balk"><i id="balk"></i></div><span id="teller">0 van 12 beoordeeld</span></div>
+    <a class="knop klein" href="#versturen">Naar versturen</a>
   </div>
 </header>
 
 <main>
 
 <section class="hero">
-  <p class="mono">Ronde 3 &middot; door IBE MOTION</p>
-  <h1>Jullie feedback, <em>verwerkt</em></h1>
-  <p class="intro">Hieronder staan de twaalf video's opnieuw, nu in de gekozen stijl en met jullie opmerkingen erin. Kijk ze door en geef per video aan wat goed is en wat nog anders moet. Daarna maken we alle shorts in deze stijl.</p>
-  <ul class="nieuw">
-    <li>Elk onderwerp wordt afgemaakt, zonder abrupt einde</li>
-    <li>Nieuwe ondertitels: klein, wit, woord voor woord</li>
-    <li>Meer zoom in en uit</li>
-    <li>Korte tussenshots van wie luistert</li>
-    <li>Soms eerst beiden in beeld, dan de spreker</li>
-    <li>Cases met een grote kop in beeld</li>
-    <li>Muziek onder elke video, in drie soorten</li>
-    <li>Acht nieuwe thumbnails</li>
-  </ul>
+  <p class="mono">Stijltest ronde 2 &middot; door IBE MOTION</p>
+  <h1>Kies de stijl van <em>jullie shorts</em></h1>
+  <p class="intro">Hieronder staan twaalf proefvideo's uit de podcast van Floris en Isame, in vier stijlen. Kijk ze rustig door en geef aan wat jullie mooi vinden en wat niet. Met jullie keuzes maken we daarna alle shorts in één vaste stijl.</p>
   <ol class="stappen">
-    <li><b>1</b><span>Bekijk de video's en tik aan wat mooi is en wat weg mag.</span></li>
-    <li><b>2</b><span>Kies de muziek en de losse onderdelen.</span></li>
-    <li><b>3</b><span>Kies de thumbnails en verstuur het overzicht.</span></li>
+    <li><b>1</b><span>Bekijk de vier stijlen en kies jullie favoriet: A, B, C of D.</span></li>
+    <li><b>2</b><span>Geef per video aan welke onderdelen wel en niet mogen blijven.</span></li>
+    <li><b>3</b><span>Kies de losse onderdelen en de thumbnails, en verstuur het overzicht.</span></li>
   </ol>
   <p class="klein-tekst">Jullie keuzes blijven bewaard op dit apparaat. Je kunt dus tussendoor stoppen en later verdergaan.</p>
 </section>
 
-<section id="videos">
+<section id="stijlen">
   <p class="mono">Stap 1</p>
-  <h2>Twaalf video's, <em>per onderdeel</em></h2>
-  <p class="sub">Onder elke video staan de onderdelen die erin zitten. Tik op het vinkje bij wat jullie mooi vinden en op het kruisje bij wat weg mag. Niets aantikken mag ook. Zet het geluid aan voor de muziek.</p>
+  <h2>Vier stijlen, <em>één favoriet</em></h2>
+  <p class="sub">A, B en C laten hetzelfde fragment zien, zodat je het verschil goed ziet. D is een ander fragment, omdat die stijl werkt met wisselende shots.</p>
+  <div class="stijlen" id="stijlkaarten"></div>
+  <div class="keuzeregel">
+    <span>Onze favoriet:</span>
+    <div class="letters groot" id="favoriet"></div>
+  </div>
+</section>
+
+<section id="videos">
+  <p class="mono">Stap 2</p>
+  <h2>Alle twaalf video's, <em>per onderdeel</em></h2>
+  <p class="sub">Onder elke video staan de onderdelen die erin zitten. Tik op het vinkje bij wat jullie mooi vinden en op het kruisje bij wat weg mag. Niets aantikken mag ook.</p>
   <div class="filter" id="filter"></div>
   <div class="videos" id="videolijst"></div>
 </section>
 
 <section id="mix">
-  <p class="mono">Stap 2</p>
-  <h2>Muziek en <em>losse onderdelen</em></h2>
-  <p class="sub">Dit geldt straks voor alle shorts. Kies per onderdeel wat jullie willen.</p>
+  <p class="mono">Stap 3</p>
+  <h2>Stel jullie <em>eigen mix</em> samen</h2>
+  <p class="sub">Vinden jullie de letter van de ene stijl mooi en de opbouw van de andere? Kies hier per onderdeel. Dan combineren wij het.</p>
   <div class="mix" id="mixlijst"></div>
 </section>
 
 <section id="thumbnails">
-  <p class="mono">Stap 3</p>
-  <h2>Veertien <em>thumbnails</em></h2>
-  <p class="sub">Tik op de thumbnails die jullie aanspreken. Meerdere kiezen mag. Nummer 7 tot en met 14 zijn nieuw, 1 tot en met 6 kennen jullie al.</p>
+  <p class="mono">Thumbnails</p>
+  <h2>Zes varianten voor de <em>voorkant</em></h2>
+  <p class="sub">Tik op de thumbnails die jullie aanspreken. Meerdere kiezen mag.</p>
   <div class="thumbs" id="thumblijst"></div>
-  <label class="veld"><span>Opmerking over de thumbnails</span><textarea id="thumbtxt" rows="2" placeholder="Bijvoorbeeld: nummer 11 is mooi, maar dan met de foto van nummer 7"></textarea></label>
+  <label class="veld"><span>Opmerking over de thumbnails</span><textarea id="thumbtxt" rows="2" placeholder="Bijvoorbeeld: nummer 4 is mooi, maar dan met de foto van nummer 1"></textarea></label>
 </section>
 
 <section id="versturen">
   <p class="mono">Klaar</p>
-  <h2>Verstuur jullie <em>feedback</em></h2>
-  <p class="sub">Hieronder staat alles wat jullie hebben ingevuld op een rij. Deel het, kopieer het of stuur het via mail of WhatsApp.</p>
+  <h2>Verstuur jullie <em>keuzes</em></h2>
+  <p class="sub">Hieronder staat alles wat jullie hebben ingevuld op een rij. Kopieer het of stuur het door via mail of WhatsApp.</p>
   <div class="eind">
     <div class="eind-links">
       <label class="veld"><span>Wie vult dit in?</span><input id="naam" type="text" placeholder="Naam" autocomplete="name"></label>
       <label class="veld"><span>Nog iets dat we moeten weten?</span><textarea id="alg" rows="4" placeholder="Algemene opmerkingen, wensen of twijfels"></textarea></label>
       <div class="knoppen">
-        <button class="knop" id="deel" type="button" hidden>Deel overzicht</button>
         <button class="knop" id="kopieer" type="button">Kopieer overzicht</button>
-        <a class="knop lijn" id="wa" href="#" target="_blank" rel="noopener">Deel via WhatsApp</a>
         <a class="knop lijn" id="mail" href="#">Verstuur per mail</a>
+        <a class="knop lijn" id="wa" href="#" target="_blank" rel="noopener">Deel via WhatsApp</a>
         <button class="knop lijn" id="download" type="button">Download als tekst</button>
       </div>
-      <p class="klein-tekst" id="melding">Bij delen, mail en WhatsApp kies je zelf naar wie het gaat.</p>
+      <p class="klein-tekst" id="melding">Bij mail en WhatsApp kies je zelf naar wie het gaat.</p>
       <button class="wis" id="wis" type="button">Alles wissen en opnieuw beginnen</button>
     </div>
     <pre class="overzicht" id="overzicht"></pre>
@@ -96,6 +95,6 @@
   <p class="mono">Proefversies voor Adsnify &middot; gemaakt door IBE MOTION &middot; niet bedoeld om verder te delen</p>
 </footer>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=1"></script>
 </body>
 </html>
